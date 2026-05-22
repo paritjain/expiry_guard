@@ -1,0 +1,111 @@
+{
+  "foodItems": [
+    {
+      "id": "food_gjjy2diq7",
+      "userId": "default-user",
+      "name": "Milk",
+      "category": "Dairy",
+      "purchaseDate": "2026-05-21",
+      "expiryDate": "2026-05-28",
+      "status": "wasted",
+      "remainingPercentage": 0,
+      "estimatedCost": 3,
+      "createdAt": "2026-05-21T17:09:11.870Z"
+    },
+    {
+      "id": "food_ijzdec81r",
+      "userId": "default-user",
+      "name": "Spinach",
+      "category": "Produce",
+      "purchaseDate": "2026-05-21",
+      "expiryDate": "2026-05-25",
+      "status": "consumed",
+      "remainingPercentage": 0,
+      "estimatedCost": 3,
+      "createdAt": "2026-05-21T17:09:57.267Z"
+    },
+    {
+      "id": "food_131r9n0am",
+      "userId": "default-user",
+      "name": "Chicken",
+      "category": "Meat",
+      "purchaseDate": "2026-05-21",
+      "expiryDate": "2026-05-24",
+      "status": "consumed",
+      "remainingPercentage": 0,
+      "estimatedCost": 3,
+      "createdAt": "2026-05-21T17:10:47.398Z"
+    },
+    {
+      "id": "food_a9f3ltzkm",
+      "userId": "default-user",
+      "name": "avacados",
+      "category": "Other",
+      "purchaseDate": "2026-05-21",
+      "expiryDate": "2026-05-28",
+      "status": "consumed",
+      "remainingPercentage": 0,
+      "estimatedCost": 3,
+      "createdAt": "2026-05-21T17:15:57.047Z"
+    },
+    {
+      "id": "food_jubremlrc",
+      "userId": "default-user",
+      "name": "fresh mil",
+      "category": "Other",
+      "purchaseDate": "2026-05-22",
+      "expiryDate": "2026-05-29",
+      "status": "fresh",
+      "remainingPercentage": 50,
+      "estimatedCost": 2,
+      "createdAt": "2026-05-22T09:00:48.067Z"
+    },
+    {
+      "id": "food_4ohh100gr",
+      "userId": "default-user",
+      "name": "bread",
+      "category": "Other",
+      "purchaseDate": "2026-05-22",
+      "expiryDate": "2026-05-29",
+      "status": "fresh",
+      "remainingPercentage": 100,
+      "estimatedCost": 3,
+      "createdAt": "2026-05-22T09:01:08.888Z"
+    },
+    {
+      "id": "food_r634v2zwg",
+      "userId": "default-user",
+      "name": "spinach",
+      "category": "Other",
+      "purchaseDate": "2026-05-22",
+      "expiryDate": "2026-05-29",
+      "status": "fresh",
+      "remainingPercentage": 100,
+      "estimatedCost": 3,
+      "createdAt": "2026-05-22T09:01:23.480Z"
+    },
+    {
+      "id": "food_thly82aju",
+      "userId": "default-user",
+      "name": "burger",
+      "category": "Other",
+      "purchaseDate": "2026-05-22",
+      "expiryDate": "2026-05-29",
+      "status": "fresh",
+      "remainingPercentage": 100,
+      "estimatedCost": 3,
+      "createdAt": "2026-05-22T09:01:40.362Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "alert_2shunbk9l",
+      "foodItemId": "food_ijzdec81r",
+      "foodItemName": "Spinach",
+      "type": "expiring_soon",
+      "message": "⏳ Heads up! Your Spinach will expire in 3 days. Use it up!",
+      "read": false,
+      "createdAt": "2026-05-22T08:59:41.039Z"
+    }
+  ]
+}
